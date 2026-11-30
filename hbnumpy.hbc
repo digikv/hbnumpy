@@ -1,0 +1,5 @@
+description=hbnumpy: NumPy-like numeric arrays (linear algebra, statistics, random, FFT, CSV)
+
+incpaths=.
+libpaths=lib/${hb_plat}/${hb_comp}
+libs=hbnumpy

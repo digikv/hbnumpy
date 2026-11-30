@@ -1,0 +1,9 @@
+lib/
+obj/
+*.exe
+*.o
+*.obj
+*.blog
+tests/test
+tests/docex
+tests/classmin
